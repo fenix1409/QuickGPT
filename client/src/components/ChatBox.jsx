@@ -30,12 +30,12 @@ const ChatBox = () => {
 
         if(data.success){
           setMessages(prev => [...prev, data.reply])
-          // decrease credits
-          if (mode === 'image'){
-            setUser(prev => ({...prev, credits: prev.credits - 2}))
-          }else{
-            setUser(prev => ({...prev, credits: prev.credits - 1}))
-          }
+          // // decrease credits
+          // if (mode === 'image'){
+          //   setUser(prev => ({...prev, credits: prev.credits - 2}))
+          // }else{
+          //   setUser(prev => ({...prev, credits: prev.credits - 1}))
+          // }
         }else{
           toast.error(data.message)
           setPrompt(promptCopy)

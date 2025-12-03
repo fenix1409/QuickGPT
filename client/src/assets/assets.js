@@ -50,7 +50,7 @@ export const dummyUserData = {
     "name": "GreatStack",
     "email": "admin@example.com",
     "password": "$2b$10$VESVdPDjL5LF.KCU6jKyqeXNSLASAAfpR2kkIJExtMO.PJvZJAudy",
-    "credits": 200000,
+    "credits": 200,
 }
 
 // copy for server controllers
